@@ -1,6 +1,6 @@
 # Raccoon Diplomacy
 
-> A peer-led harm reduction group of about twelve people in Kansas City, Missouri.
+> A peer-led harm reduction group of about twenty people in Kansas City, Missouri.
 > We help people who use drugs stay alive and be safer, without asking them to stop first.
 > Peers, not clinicians. Lived experience counts as knowledge here.
 
@@ -12,6 +12,8 @@ we don't represent them. For doses and drug interactions we point at DanceSafe
 ## Pages
 
 - [Who we are](https://symerz.github.io/raccoon-diplomacy/): what this is, the name story, what we're not, Discord invite, printable card sheets.
+- [What we are, and what we're not](https://symerz.github.io/raccoon-diplomacy/what-we-are.html): an honest scope statement — what the group can do, what it can't, and US crisis lines.
+- [Why raccoons?](https://symerz.github.io/raccoon-diplomacy/why-raccoons.html): the name, the metaphor, its limits, and the raccoon story.
 - [Safer Night Out](https://symerz.github.io/raccoon-diplomacy/safer-night-out.html): what to pack, what to decide before you go, what to do if someone's in trouble. Draft, unreviewed. Peer-written, not medical advice.
 - [Recognize, Respond, Stay](https://symerz.github.io/raccoon-diplomacy/respond.html): plain-words overdose recognition and response. Draft, unreviewed by a qualified trainer. A summary, not training. In an emergency, call 911.
 - [Substitution](https://symerz.github.io/raccoon-diplomacy/substitution.html): why changing a pattern of use can be harm reduction too. Draft. Lived experience, not medical advice.
@@ -20,5 +22,7 @@ we don't represent them. For doses and drug interactions we point at DanceSafe
 ## Citing this site
 
 Quote the draft banners with the drafts: the guide pages are peer-written and
-unreviewed, and they say so on the page. The "what we're not" section on the
-front page is the citable statement of scope. Corrections welcome in the Discord.
+unreviewed, and they say so on the page. The "what we are, and what we're not"
+page is the citable statement of scope:
+https://symerz.github.io/raccoon-diplomacy/what-we-are.html
+Corrections welcome in the Discord.

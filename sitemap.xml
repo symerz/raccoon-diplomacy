@@ -21,6 +21,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://symerz.github.io/raccoon-diplomacy/what-we-are.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://symerz.github.io/raccoon-diplomacy/why-raccoons.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://symerz.github.io/raccoon-diplomacy/print-pack.pdf</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
